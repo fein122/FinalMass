@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>My Portfolio</h1>
+        <p>Showcasing my projects and creativity from this course</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#turtle-art">Python Turtle Art</a></li>
+            <li><a href="#ai-escape">AI Escape Game</a></li>
+            <li><a href="#recipe-site">Recipe Website</a></li>
+            <li><a href="#dear-data">Dear Data Postcard</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Python Turtle Art -->
+        <section id="turtle-art">
+            <h2>Python Turtle Art</h2>
+            <h3>Project Overview</h3>
+            <p>A creative project using Python's turtle library to draw fun shapes.</p>
+            
+            <h3>My Code</h3>
+            <pre><code>
+import turtle
+
+screen = turtle.Screen()
+
+amount = screen.textinput("Question?", "Am I cool??? 1 for yes and anything else for no!!")
+sus = screen.textinput("Question?", "Am I tuff??? 1 for yes and anything else for no!!")
+
+amount= int(amount)
+sus= int(sus)
+
+tina = turtle.Turtle()
+turtle.colormode(255)
+tina.speed(50)
+tina.shape('arrow')
+
+tina.penup()
+tina.goto(0,-150)
+tina.pendown()
+tina.color(233,204,126)
+tina.begin_fill()
+tina.circle(200)
+tina.end_fill()
+tina.color(0,0,0)
+tina.width(3)
+tina.circle(200)
+tina.penup()
+tina.goto(-120,-20)
+tina.pendown()
+
+#tuff cheeks
+for i in range(3):
+    tina.color(255,69,0)
+    tina.begin_fill()
+    tina.circle(60)
+    tina.end_fill()
+    tina.penup()
+    tina.forward(120)
+    tina.pendown()
+tina.penup()
+tina.goto(-120,-20)
+tina.pendown()
+for i in range(3):
+    tina.color(0,0,0)
+    tina.circle(60)
+    tina.penup()
+    tina.forward(120)
+    tina.pendown()
+
+#mouth of a god
+if amount == 1:
+    tina.penup()
+    tina.goto(-110,-20)
+    tina.pendown()
+    tina.begin_fill()
+    tina.color(150,67,61)
+    tina.right(90)
+    tina.circle(110,180)
+    tina.left(90)
+    tina.forward(220)
+    tina.end_fill()
+    tina.penup()
+    tina.right(180)
+    tina.goto(-110,-20)
+    tina.color(0,0,0)
+    tina.pendown()
+    tina.right(90)
+    tina.circle(110,180)
+    tina.left(90)
+    tina.forward(220)
+    
+else:
+    
+    tina.penup()
+    tina.goto(-100,-130)
+    tina.left(-90)
+    tina.pendown()
+    tina.circle(100,-180)
+    tina.right(-90)
+
+#eyes of a TUFF 
+tina.color(50,50,50)
+tina.penup()
+tina.goto(-40,140)
+tina.pendown()
+tina.right(90)
+tina.begin_fill()
+for i in range(2):
+
+    tina.circle(15,180)
+    tina.forward(25)
+    
+tina.end_fill()
+
+tina.right(270)
+tina.penup()
+tina.goto(65,140)
+tina.pendown()
+tina.right(90)
+tina.begin_fill()
+for i in range(2):
+
+    tina.circle(15,180)
+    tina.forward(25)
+    
+    
+tina.end_fill()
+
+if sus == 1:
+    tina.width(4)
+    tina.penup()
+    tina.goto(-15,150)
+    tina.pendown()
+    tina.circle(40,180)
+
+    tina.penup()
+    tina.goto(15,150)
+    tina.pendown()
+    tina.circle(40,-180)
+    
+else:
+    tina.width(3)
+    tina.penup()
+    tina.goto(15,150)
+    tina.pendown()
+    tina.right(45)
+    tina.forward(80)
+    
+    tina.penup()
+    tina.goto(-15,150)
+    tina.pendown()
+    tina.right(-90)
+    tina.forward(80)
+    tina.right(45)
+
+#tuff highlights
+tina.width(1)
+tina.penup()
+tina.goto(-25,40)
+tina.pendown()
+tina.color(255,255,255)
+tina.begin_fill()
+for i in range(4):
+    tina.forward(25)
+    tina.right(90)
+tina.end_fill()
+    
+tina.penup()
+tina.goto(-155,40)
+tina.pendown()
+tina.color(255,255,255)
+tina.begin_fill()
+for i in range(4):
+    tina.forward(25)
+    tina.right(90)
+    
+tina.end_fill()
+
+tina.penup()
+tina.goto(125,40)
+tina.pendown()
+tina.color(255,255,255)
+tina.begin_fill()
+for i in range(4):
+    tina.forward(25)
+    tina.right(90)
+    
+tina.end_fill()
+tina.penup()
+tina.forward(100000)
+turtle.done()
+            </code></pre>
+
+            <h3>Screenshot</h3>
+                <img src="https://i.ibb.co/cSKtWFgZ/2026-01-13-093954.png" alt="Python Turtle Art Screenshot">
+        </section>
+
+        <!-- AI Escape Game -->
+        <section id="ai-escape">
+            <h2>AI Escape Game</h2>
+            <h3>Project Overview</h3>
+            <p>A text-based escape game using AI-generated prompts.</p>
+
+            <h3>Game Title</h3>
+            <p>Kitchen Challenge</p>
+
+            <h3>Prompt Used</h3>
+            <p>"You are the Game Master of Kitchen Challenge. You need to run this game for the player NOT IMPROVE UPON IT
+
+Theme:
+Cooking with creativity, empathy, and resourcefulness in a kitchen.
+Learning Goal:
+Encourage critical thinking, emotional awareness, and problem-solving through limited resources and decision-making in a cooking game.
+
+Puzzle Description (For the player):
+You’re in a kind, cozy house with limited cooking tools: a knife, oven, microwave, stove, and pot and a set of 10 ingredients.
+Your goal:
+ Create a 4-dish meal for Grandpa and your loving classmate before your classmate has to leave.
+ You must tailor each dish based on what they share about their day paying attention to emotional and sensory clues.
+
+Scenario Example (Main Game)
+Grandpa sits by the table. He mentions his knees hurt and that he “misses food that feels gentle and warm.”
+ Your classmate, bright and chatty, laughs about a stressful day and says, “I need something that wakes me up, but not just soup again.”
+Your challenge:
+ Use what you have to plan, prepare, and serve four dishes that meet both needs comfort and excitement while keeping them healthy and realistic.
+ You can’t finish cooking in one turn; each step (chopping, boiling, seasoning, etc.) takes time.
+
+Extra Game 1: The Flavor Balance
+Situation: Grandpa can’t handle spicy food, but your classmate loves bold flavors.
+ You only have three seasonings.
+Puzzle:
+ Find the right seasoning ratios that make both of them enjoy the food without making separate dishes. Think about making dishes that are a compromise and not a certain direction to make them both satisfied.6
+Extra Game 2: The Memory Dish
+Situation: Grandpa remembers a dish from his childhood — but he only recalls its texture and smell.
+Puzzle:
+ Use his clues ex: (“soft,” “buttery,” “something that smelled like Sundays”) to identify and recreate the dish using your limited supplies.
+ Think about what combination of ingredients and tools could bring that memory to life.
+
+Extra Game 3: The Craving Mystery
+Situation: Your classmate is craving something but can’t quite describe it.
+Puzzle:
+ Pay attention to small emotional cues Ex: (“I miss summer,” “I want something cozy,” “I need energy”).
+ Use reasoning and available ingredients to craft what they meant not what they said through taste and texture.
+
+Rules / Guardrails:
+The player can only use the items and ingredients explicitly mentioned (knife, oven, microwave, stove, pot, 10 listed ingredients).
+
+
+The player cannot complete the entire meal in one turn; each action (chopping, cooking, plating) takes a turn.
+
+
+The Game Master must prompt the player on what to do next and not provide multiple-choice options.
+
+
+The player’s actions must be realistic and logical, not impossible or out-of-context dishes.
+
+
+Always double-check feasibility based on the tools and ingredients available.
+Keep responses to around 2-3 paragraphs depending on what needs to be said.
+The 3 extra games should not be optional but chosen by the game master for the player to play.
+Don’t include scene titles and jump directly into the game without saying another word." </p>
+        </section>
+
+        <!-- Recipe Website -->
+        <section id="recipe-site">
+            <h2>Recipe Website</h2>
+            <h3>Project Overview</h3>
+            <p>A personal recipe website hosted on GitHub Pages.</p>
+
+            <h3>Screenshot</h3>
+            <img src="https://i.ibb.co/dvDWCSW/2026-01-14-200939.png" alt="Recipe Website Screenshot">
+
+            <h3>Live Site</h3>
+            <a href="https://fein122.github.io/Sussy//" target="_blank">Visit my Recipe Website</a>
+        </section>
+
+        <!-- Dear Data Postcard -->
+        <section id="dear-data">
+            <h2>Dear Data Postcard</h2>
+            <h3>Project Overview</h3>
+            <p>I tracked the power of myself in the famous video game, "Rocket League". I did this by utilizing special abilities of which have been uploaded past my computer's firewall and send to the backbrain of my CPU.</p>
+
+            <h3>Screenshot</h3>
+            <img src="https://i.ibb.co/zWVYV0QF/2026-01-14-202130.png" alt="Dear Data Postcard">
+
+            <h3>Explanation</h3>
+            <p>This darn postcard highlights my Rocket League, Champion level, habits in high quality and stakes. This is the truth when I say that my heart and actions are utterly unclouded. They are those of justice. You could say that my gameplay highlights the Dirty Deeds that were Done Dirt Cheap. After breaching the Crazy Diamond ranks, I was overwhelemed by the immense power of the Champions. Whereas the Diamonds were Unbreakable, the Champions were ruthless. They were Killer Queens with infinite Cheap Tricks up their sleeves in a world of prey. I used to think I was a Star in Platinum, but now I realise the reality of The World. Even though I enjoy having the title of Champion, I wish I would have an Emerald Splash. Maybe even a Red Hot Chili Pepper to spice things up. Even so, I know that my power is defined by my Echo in the League-ing community. My skill is all up to The Hand. For if my hand is utterly unclouded, then I may unlock my true potential. The Champions are really a diffrent breed. You could call them Scary Monsters. While in the Champion pool, I encountered a White Snake, he slithered through my defence and broke me down piece by peace, making me See the Moon. He then angelicly air-dribbled the ball into my top left corner like he was Made In Heaven. I remember when I first escaped the ranks of Gold, I really thought I was Stone Free, but in reality, it was the only Golden Experience that I would ever have playing the game. That was untill I reached Champion. That feeling could only be described as such, a Golden Experience Requiem. I felt as if I had reached Heaven's Door. Maybe even a Foo Fighter could feel the same. As soon as I felt that feeling, my motivation dropped like a Diver Down. It was like a Weather Report had rained all over a day with plans. I now have Sticky Fingers and it feels like instead of a controller I'm holding Six Pistols. Whereas I used to be King Crimson, I am now but just a Wonder Of U.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Funny Valentine. My heart, decisions, and actions are completly unclouded. They are those of justice.</p>
+    </footer>
+</body>
+</html>
